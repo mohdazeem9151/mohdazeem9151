@@ -42,3 +42,12 @@ Data, policy and field research. R, Python, Stata, SQL, Power BI, QGIS, survey m
 - F6S: https://www.f6s.com/mohd.-azeem
 
 
+
+- Mastodon: https://mastodon.social/@mohdazeem9151
+- Issuu: https://issuu.com/mohdazeem9151
+- Vimeo: https://vimeo.com/mohdazeem9151
+- LeetCode: https://leetcode.com/u/M0WWQLY4Ub/
+- Zenodo: https://zenodo.org/account/settings/profile
+
+
+

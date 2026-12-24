@@ -22,3 +22,9 @@ Data, policy and field research. R, Python, Stata, SQL, Power BI, QGIS, survey m
 - Kaggle: https://www.kaggle.com/mohdazeem9151
 - Wellfound: https://wellfound.com/u/mohd-azeem-30
 - Academia.edu: https://vvgnli.academia.edu/MOHDAZEEM
+- Peerlist: https://peerlist.io/mohdazeem9151
+- Hashnode: https://hashnode.com/@mohdazeem9151
+- DEV: https://dev.to/mohdazeem9151
+- Product Hunt: https://www.producthunt.com/@mohdazeem9151
+- HackerRank: https://www.hackerrank.com/profile/mohdazeem9151
+- Contra: https://contra.com/mohd_azeem_73oknxnu

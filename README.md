@@ -35,3 +35,10 @@ Data, policy and field research. R, Python, Stata, SQL, Power BI, QGIS, survey m
 
 
 - Linktree: https://linktr.ee/mohdazeem9151- CodePen: https://codepen.io/mohdazeem9151
+
+- Quora: https://www.quora.com/profile/MOHD-AZEEM-935
+- Tumblr: https://mohdazeem9151.tumblr.com/
+- Bluesky: https://bsky.app/profile/mohdazeem9151.bsky.social
+- F6S: https://www.f6s.com/mohd.-azeem
+
+

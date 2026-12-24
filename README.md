@@ -13,3 +13,12 @@ Data, policy and field research. R, Python, Stata, SQL, Power BI, QGIS, survey m
 - Labour Codes in India
 - Socio-economic data analysis of human-elephant interactions
 - Dvara KhetScore dissertation research
+
+
+## Profiles
+
+- Medium: https://medium.com/@mohd.azeemstjames123
+- Substack: https://mohdazeem9151.substack.com/
+- Kaggle: https://www.kaggle.com/mohdazeem9151
+- Wellfound: https://wellfound.com/u/mohd-azeem-30
+- Academia.edu: https://vvgnli.academia.edu/MOHDAZEEM

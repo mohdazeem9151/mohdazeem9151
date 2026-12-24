@@ -28,3 +28,9 @@ Data, policy and field research. R, Python, Stata, SQL, Power BI, QGIS, survey m
 - Product Hunt: https://www.producthunt.com/@mohdazeem9151
 - HackerRank: https://www.hackerrank.com/profile/mohdazeem9151
 - Contra: https://contra.com/mohd_azeem_73oknxnu
+- Indie Hackers: https://www.indiehackers.com/mohdazeem9151
+- SlideShare: https://www.slideshare.net/MOHDAZEEM896540
+- Behance: https://www.behance.net/mohdazeem11
+
+
+

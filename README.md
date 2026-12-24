@@ -34,3 +34,4 @@ Data, policy and field research. R, Python, Stata, SQL, Power BI, QGIS, survey m
 
 
 
+- Linktree: https://linktr.ee/mohdazeem9151- CodePen: https://codepen.io/mohdazeem9151

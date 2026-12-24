@@ -1,16 +1,15 @@
-## Hi there 👋
+# Mohd Azeem
 
-<!--
-**mohdazeem9151/mohdazeem9151** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Research Associate, VVGNLI | Part-time Consultant, FERAL (US-funded CAFE) | M.Sc. Digital Society, CURAJ
 
-Here are some ideas to get you started:
+Data, policy and field research. R, Python, Stata, SQL, Power BI, QGIS, survey microdata.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Portfolio: https://mohdazeem9151.github.io
+- LinkedIn: https://www.linkedin.com/in/mohd-azeem-658697345
+- ORCID: https://orcid.org/0009-0008-7874-1614
+
+## Current work
+
+- Labour Codes in India
+- Socio-economic data analysis of human-elephant interactions
+- Dvara KhetScore dissertation research
